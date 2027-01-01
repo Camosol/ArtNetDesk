@@ -2,6 +2,13 @@
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <item>
+      <title>ArtNet Desk 1.1.0</title>
+      <sparkle:version>2</sparkle:version>
+      <sparkle:shortVersionString>1.1.0</sparkle:shortVersionString>
+      <pubDate>Fri, 01 Jan 2027 10:00:33 GMT</pubDate>
+      <enclosure url="https://github.com/Camosol/ArtNetDesk/releases/download/v1.1.0/ArtNetDesk-1.1.0.zip" sparkle:edSignature="ZpVegP58ujISO45Nef6w9sX5hGTaqNaIti1z6qqrChXDww0vYNodNV4UnC5AsMRGXvvzRaIQ0k8wPVVNVT8NCg==" length="2187011" type="application/octet-stream" />
+    </item>
+    <item>
       <title>ArtNet Desk 1.0.0</title>
       <sparkle:version>1</sparkle:version>
       <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
