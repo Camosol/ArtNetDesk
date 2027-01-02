@@ -22,7 +22,7 @@ Closing the window leaves the controller running. To stop it, choose **Quit ArtN
 
 ## Stream Deck control
 
-Install the dedicated [Bitfocus Companion module](https://github.com/Camosol/ArtNetDesk-companion-module) for scene selection, ready-made buttons and live feedback. Run both apps on the same Mac and match their Companion port settings. The default is `8765`.
+Install the dedicated [Bitfocus Companion module](COMPANION.md) for scene selection, ready-made buttons and live feedback. Run both apps on the same Mac and match their Companion port settings. The default is `8765`.
 
 The app’s **Companion** window also includes a Generic HTTP button exporter and manual setup guide.
 
